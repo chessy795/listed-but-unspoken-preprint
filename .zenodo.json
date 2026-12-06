@@ -1,0 +1,10 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "Listed but unspoken: Cross-linguistic spoken frequency norms for 133,302 dictionary phrases in twelve languages",
+  "creators": [{"name": "Pang, Peter", "affiliation": "Independent researcher"}],
+  "description": "Preprint. Spoken frequency norms for all 133,302 multiword entries of phrase dictionaries in twelve languages, counted in YouTube captions and transcribed Mandarin speech, validated against published idiom norms in five languages and against conversation. Data and code: https://doi.org/10.5281/zenodo.24886482",
+  "keywords": ["idioms", "multiword expressions", "formulaic language", "spoken frequency norms", "YouTube captions", "dictionaries", "cross-linguistic"],
+  "license": "cc-by-4.0",
+  "related_identifiers": [{"identifier": "10.5281/zenodo.24886482", "relation": "isSupplementedBy", "resource_type": "dataset"}]
+}
